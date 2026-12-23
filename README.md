@@ -1,9 +1,9 @@
 
 ## Hello, I'm Shruti 👋
 
-- 🎓 B.Tech student at **Galgotias University**
-- 💻 Building full-stack projects with **Next.js** and **Supabase**
-- 🌱 Currently solving **DSA** in **C++** 
+-  B.Tech student at **Galgotias University**
+-  Building full-stack projects with **Next.js** and **Supabase**
+-  Currently solving **DSA** in **C++** 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shruti-yadav-566406362"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
