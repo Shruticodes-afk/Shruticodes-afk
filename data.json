@@ -1,10 +1,10 @@
 {
   "leetcode": {
-    "rating": 1227,
-    "global_rank": 887259,
-    "total": 896435,
-    "attended": 7,
-    "top": 98.99
+    "rating": 1219,
+    "global_rank": 889329,
+    "total": 897632,
+    "attended": 8,
+    "top": 99.09
   },
   "codechef": {
     "rating": 795,
@@ -13,7 +13,7 @@
     "div": 4,
     "global_rank": 191355,
     "country_rank": 185873,
-    "solved": 113,
+    "solved": 130,
     "contests": 9,
     "dsa_rating": 1293,
     "dsa_highest": 1342,
